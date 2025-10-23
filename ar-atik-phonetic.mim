@@ -1,0 +1,122 @@
+;; ar-atik-phonetic.mim -- Arabic input method with phonetic layout
+;; Copyright (C) 2025 Atikur Rahman Chitholian <chitholian@gmail.com>
+;; This file is part of the m17n database; a sub-part of the m17n library.
+
+(input-method ar "Atik Phonetic")
+
+(description "Arabic input method using phonetic transliteration.
+Type English letters that sound like Arabic letters.
+")
+
+(title "ع")
+
+(map
+ (trans
+  ;; Basic Arabic Letters
+  ("a" "ا")     ;; Alif
+  ("b" "ب")     ;; Ba
+  ("t" "ت")     ;; Ta
+  ("th" "ث")    ;; Tha
+  ("j" "ج")     ;; Jim
+  ("H" "ح")     ;; Ha (emphatic)
+  ("kh" "خ")    ;; Kha
+  ("d" "د")     ;; Dal
+  ("dh" "ذ")    ;; Dhal
+  ("r" "ر")     ;; Ra
+  ("z" "ز")     ;; Zay
+  ("s" "س")     ;; Sin
+  ("sh" "ش")    ;; Shin
+  ("S" "ص")     ;; Sad (emphatic)
+  ("D" "ض")     ;; Dad (emphatic)
+  ("T" "ط")     ;; Ta (emphatic)
+  ("Z" "ظ")     ;; Za (emphatic)
+  ("3" "ع")     ;; Ayn
+  ("gh" "غ")    ;; Ghayn
+  ("f" "ف")     ;; Fa
+  ("q" "ق")     ;; Qaf
+  ("k" "ك")     ;; Kaf
+  ("l" "ل")     ;; Lam
+  ("m" "م")     ;; Mim
+  ("n" "ن")     ;; Nun
+  ("h" "ه")     ;; Ha
+  ("w" "و")     ;; Waw
+  ("y" "ي")     ;; Ya
+
+  ;; Hamza forms
+  ("'" "ء")     ;; Hamza
+  ("2" "ء")     ;; Hamza (alternate)
+  ("A" "أ")     ;; Alif with Hamza above
+  ("aa" "آ")    ;; Alif Madda
+  ("i" "إ")     ;; Alif with Hamza below
+  ("o" "ؤ")     ;; Waw with Hamza
+  ("e" "ئ")     ;; Ya with Hamza
+
+  ;; Taa Marbuta and Alif Maqsura
+  ("p" "ة")     ;; Taa Marbuta
+  ("Y" "ى")     ;; Alif Maqsura
+
+  ;; Diacritical marks (Tashkeel)
+  ("F" "َ")     ;; Fatha
+  ("K" "ِ")     ;; Kasra
+  ("u" "ُ")     ;; Damma
+  ("N" "ً")     ;; Tanwin Fath
+  ("I" "ٍ")     ;; Tanwin Kasr
+  ("U" "ٌ")     ;; Tanwin Damm
+  ("~" "ّ")     ;; Shadda
+  ("O" "ْ")     ;; Sukun
+
+  ;; Special characters
+  ("," "،")     ;; Arabic comma
+  (";" "؛")     ;; Arabic semicolon
+  ("?" "؟")     ;; Arabic question mark
+
+  ;; Numbers (Arabic-Indic)
+  ("0" "٠")
+  ("1" "١")
+  ("2" "٢")
+  ("3" "٣")
+  ("4" "٤")
+  ("5" "٥")
+  ("6" "٦")
+  ("7" "٧")
+  ("8" "٨")
+  ("9" "٩")
+
+  ;; Alternative number input (keeping Western numerals)
+  ("#0" "0")
+  ("#1" "1")
+  ("#2" "2")
+  ("#3" "3")
+  ("#4" "4")
+  ("#5" "5")
+  ("#6" "6")
+  ("#7" "7")
+  ("#8" "8")
+  ("#9" "9")
+
+  ;; Lam-Alif ligatures
+  ("la" "لا")
+  ("lA" "لأ")
+  ("li" "لإ")
+  ("laa" "لآ")
+
+  ;; Common words and phrases shortcuts
+  ("allah" "الله")
+  ("alhamdulillah" "الحمد لله")
+  ("inshallah" "إن شاء الله")
+  ("mashallah" "ما شاء الله")
+  ("bismillah" "بسم الله")
+  ("assalamu" "السلام عليكم")
+
+  ;; Tatweel (kashida)
+  ("_" "ـ")
+  ))
+
+(state
+ (init
+  (trans)))
+
+;; Local Variables:
+;; coding: utf-8
+;; mode: lisp
+;; End:
